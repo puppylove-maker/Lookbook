@@ -972,6 +972,7 @@ const firebaseConfig = {
 const SITES = {
   "":        { col: "prompts",         admins: ["j03243619@gmail.com"] },
   "callan":  { col: "prompts_jaeseok", admins: ["jaeseokbabo@gmail.com"] },
+  "dubu":    { col: "prompts_dubu",    admins: ["zoozitwater@gmail.com"] },
 };
 // 주소 중 SITES에 있는 이름을 찾아서 고름 (저장소 주소가 바뀌어도 동작)
 const SITE = SITES[location.pathname.split("/").filter(Boolean).find(k => k in SITES && k)] || SITES[""];
