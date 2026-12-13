@@ -723,8 +723,9 @@ body.font-title-only :is(#pageTitle,.cap,.ptitle,.pills .pill,.gt,.ooc-head b){f
 .inl-in{flex:1;min-width:0;height:32px!important;padding:0 10px!important;font-size:13px!important}
 #viewDlg .cpick{gap:6px}
 #vMark button.on{box-shadow:0 0 0 1.5px var(--text) inset}
-/* ---------- 윈98 테마 : 차분한 파랑 바탕 + 회색 창 (각지게 모양 위에 색만 바꿈) ---------- */
-body.w98{--bg:#34588f;--text:#000000;--sub:#3a3a3a;--muted:#6b6b6b;--line:#808080;--soft:#d4d0c8;--win:#c0c0c0;--bar:linear-gradient(90deg,#0a246a,#3a6ea5);background:#34588f}
+/* ---------- 윈98 테마 : 맑은 파랑 바탕 + 노이즈 질감 + 회색 창 (각지게 모양 위에 색만 바꿈) ---------- */
+body.w98{--bg:#2c62c4;--text:#000000;--sub:#3a3a3a;--muted:#6b6b6b;--line:#808080;--soft:#d4d0c8;--win:#c0c0c0;--bar:linear-gradient(90deg,#0a246a,#3a6ea5);background:#2c62c4}
+body.w98::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:160px;opacity:.16;mix-blend-mode:multiply}
 body.w98 :is(dialog,#menu,.toast){--bg:#fafafa;--text:#111111;--sub:#555555;--muted:#9a9a9a;--line:#ececec;--soft:#f5f5f5;color:#111}
 body.w98 #pageTitle{color:#fff!important;text-shadow:1px 1px 0 rgba(0,0,0,.35)!important}
 body.w98 .hbtns button,body.w98 .title-chev{color:#fff}
